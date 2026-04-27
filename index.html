@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOJI | Mohamed Mostafa</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark">
+
+<div class="liquid-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+</div>
+
+<div id="skeleton-container">
+    <div class="skull">
+        <div class="eye-socket left"><div class="pupil"></div></div>
+        <div class="eye-socket right"><div class="pupil"></div></div>
+        <div class="nose-hole"></div>
+        <div class="jaw-line"></div>
+    </div>
+    <div class="spine">
+        <div class="rib-cage">
+            <div class="rib"></div>
+            <div class="rib"></div>
+            <div class="rib"></div>
+        </div>
+    </div>
+</div>
+
+<nav class="navbar glass">
+    <span class="brand">TOJI</span>
+    <button class="theme-switch" onclick="toggleTheme()">
+        <span id="modeIcon">🌙</span>
+    </button>
+</nav>
+
+<main class="scroll-container">
+    
+    <section class="page" id="hero">
+        <div class="glass hero-box reveal">
+            <h1 class="glitch-text">TOJI</h1>
+            <p class="subtitle">Egyptian Developer • UI System Specialist</p>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <section class="page" id="about">
+        <div class="glass content-box reveal">
+            <h2 class="title">About Me</h2>
+            <p class="bio">
+                A developer interested in building modern user interfaces and integrated digital systems.
+                <br><br>
+                Real Name: <span class="name-highlight">Mohamed Mostafa</span>
+            </p>
+        </div>
+    </section>
+
+    <section class="page" id="skills">
+        <div class="skills-grid reveal">
+            <div class="glass skill-card"><i data-lucide="gamepad-2"></i><span>Gamer</span></div>
+            <div class="glass skill-card"><i data-lucide="terminal"></i><span>Programmer</span></div>
+            <div class="glass skill-card"><i data-lucide="zap"></i><span>Logic</span></div>
+            <div class="glass skill-card"><i data-lucide="layers"></i><span>Projects</span></div>
+        </div>
+    </section>
+
+    <section class="page" id="links">
+        <div class="glass links-panel reveal">
+            <h2 class="title">Connect With Me</h2>
+            <div class="links-grid">
+                <a target="_blank" href="https://instagram.com/mouhamedmostafffa"><i data-lucide="instagram"></i> Instagram</a>
+                <a target="_blank" href="https://tiktok.com/@mouhamedmostafffa"><i data-lucide="video"></i> TikTok</a>
+                <a target="_blank" href="https://www.snapchat.com/add/dr.toji"><i data-lucide="ghost"></i> Snapchat</a>
+                <a target="_blank" href="https://threads.com"><i data-lucide="at-sign"></i> Threads</a>
+                <a target="_blank" href="https://wa.me/201102550730"><i data-lucide="message-circle"></i> WhatsApp</a>
+                <a target="_blank" href="#"><i data-lucide="music"></i> Spotify</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<div class="dock-container">
+    <div class="dock glass">
+        <div class="dock-item" onclick="scrollToPage('hero')" data-section="hero"><i data-lucide="home"></i></div>
+        <div class="dock-item" onclick="scrollToPage('about')" data-section="about"><i data-lucide="user"></i></div>
+        <div class="dock-item" onclick="scrollToPage('skills')" data-section="skills"><i data-lucide="cpu"></i></div>
+        <div class="dock-item" onclick="scrollToPage('links')" data-section="links"><i data-lucide="link"></i></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>lucide.createIcons();</script>
+</body>
+</html>
